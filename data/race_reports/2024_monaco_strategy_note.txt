@@ -1,0 +1,5 @@
+2024 Monaco Grand Prix strategy note
+
+Monaco is a track-position circuit where overtaking is unusually difficult. The 2024 race was heavily shaped by early race interruptions, tyre choices, and the value of maintaining position. Charles Leclerc won for Ferrari ahead of Oscar Piastri, Carlos Sainz, and Lando Norris.
+
+Because track position was so important, strategy calls had to account for whether a car would rejoin in traffic after a pit stop. A theoretical undercut at Monaco can be neutralized if the driver exits behind slower cars or cannot use the tyre advantage to overtake.

@@ -1,0 +1,7 @@
+Tyre degradation and stint planning
+
+Formula 1 teams choose stint lengths by balancing lap time, tyre wear, track position, and pit-lane time loss. Degradation appears when a tyre loses performance over a stint because of thermal stress, surface wear, graining, blistering, or sliding.
+
+High degradation usually encourages earlier pit stops and makes undercuts more powerful because fresh tyres can deliver an immediate pace advantage. Low degradation usually increases the value of track position and can make overtaking after a pit stop difficult.
+
+Strategy analysis should compare stint length, compound, clean-air pace, pit laps, and safety car timing before judging whether an alternative stop would have improved the result.
